@@ -1,0 +1,22 @@
+# Credenciales y configuracion local (no subir al repo)
+includes/config.local.php
+config.local.php
+.env
+.env.*
+
+# Editor y entorno (VS Code / Linux Mint)
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Temporales, logs y respaldos locales
+*.log
+*.bak
+*.tmp
+backups/
+dumps/
